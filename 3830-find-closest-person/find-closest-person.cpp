@@ -7,10 +7,6 @@ public:
             return 0;
         }
 
-        if(ans1 < ans2) {
-            return 1;
-        }
-
-        return 2;
+       return (ans1 < ans2) ? 1 : 2;
     }
 };
